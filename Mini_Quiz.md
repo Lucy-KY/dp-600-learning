@@ -24,3 +24,33 @@
 > * M 脚本描述完整的转换过程（如 SQL 逻辑）
 > * Dataflow Gen2 会在 Fabric Compute 上运行这些 M 转换
 > * Power Query 提供了丰富的连接器与转换能力
+
+6. Fabric 中数据访问控制分几层？
+
+7. Workspace 权限、SQL 权限、RLS/OLS 之间如何配合？
+
+8. 哪些安全机制是 “能不能访问”，哪些是 “能看到多少”？
+
+9. 在什么场景下该用 RLS / OLS / Sensitivity Labels？
+
+10. Fabric 为什么要把 平台治理 与 数据安全 分开
+
+11. Your organization uses Microsoft Fabric for data analytics solutions, including sensitive financial information that must be protected to comply with regulatory standards.
+You need to restrict user access based on their role and protect certain sensitive data within the data warehouse. 
+Each correct answer presents part of the solution. Which three actions should you take?
+* Apply sensitivity labels.
+* Endorse the data warehouse.
+>  Endorsing the warehouse will indicate that it's trustworthy, but doesn't protect the data. 
+* Implement row-level security.
+* Grant Viewer role to authorized users.
+> Granting authorized users the Viewer role might seem like a safe option but does not ensure that only authorized users can access sensitive data.
+* Use dynamic data masking.
+
+12. You are developing a complex semantic model that contains more than 20 date columns.
+You need to conform the date format for all the columns as quickly as possible.
+What should you use?
+* ALM Toolkit
+* DAX Studio
+* Tabular Editor
+* VertiPaq Analyzer
+> Tabular Editor supports semantic model modifications and saving back these changes to the semantic model, whereas DAX Studio and VertiPaq Analyzer support only read-only operations. ALM Toolkit is used for schema comparison for semantic models.

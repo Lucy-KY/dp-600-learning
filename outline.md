@@ -3,6 +3,7 @@
 * Introduction to Microsoft Fabric
 
 * OneLake Architecture & Shortcuts
+![alt text](OneLake_Arch.png)
 
 * Lakehouse Fundamentals
 
@@ -17,14 +18,17 @@
 * Working with Spark Notebooks in Fabric
 
 * Transform Data with Apache Spark
+![alt text](Spark_SQL.png)
 
 * Delta Lake Fundamentals
+![alt text](Delta_Lake_Process.png)
 
 * Lakehouse Optimization & Medallion Architecture
 
 * Scheduling, Orchestration & Monitoring
 
 * Dataflows Gen2
+![alt text](Dataflow_Gen2.png)
 
 ## 三、Analytics & BI（3 模块）
 
